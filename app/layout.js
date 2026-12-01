@@ -1,0 +1,21 @@
+import "./globals.css";
+
+export const metadata = {
+  title: "Bay Exim | Fresh produce, thoughtfully sourced",
+  description: "Bay Exim connects Gulf buyers with fresh vegetables for wholesale, retail and food service.",
+};
+
+export const viewport = { themeColor: "#183b2c" };
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+      </head>
+      <body>{children}</body>
+    </html>
+  );
+}

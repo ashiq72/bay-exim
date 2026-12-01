@@ -1,8 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  images: {
-    domains: ["i.postimg.cc", "i.ibb.co"],
-  },
+  output: "export",
 };
 
 module.exports = nextConfig;
